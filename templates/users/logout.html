@@ -1,0 +1,24 @@
+# templates/users/logout.html
+@'
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Logged Out - My Django Blog{% endblock %}
+
+{% block content %}
+<div class="auth-container">
+    <div class="auth-card">
+        <div class="auth-header">
+            <div class="logout-icon">👋</div>
+            <h2>You've Been Logged Out</h2>
+            <p>Thank you for visiting. Come back soon!</p>
+        </div>
+
+        <div class="auth-actions">
+            <a href="{% url 'login' %}" class="btn btn-primary btn-full">Log In Again</a>
+            <a href="{% url 'home' %}" class="btn btn-outline btn-full">Return to Homepage</a>
+        </div>
+    </div>
+</div>
+{% endblock %}
+'@ | Set-Content -Path "templates\users\logout.html" -Encoding utf8
